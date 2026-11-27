@@ -1512,6 +1512,7 @@
         <div>Updated: 2026 - Yogyakarta, Indonesia</div>
       </div>
     </div>
+        <p class="text-slate-400" style="margin-top:4px">Situs tidak resmi / unofficial — bukan afiliasi universitas atau SNPMB. Data © institusi masing-masing (diatribusikan); lisensi MIT hanya untuk kode. Verifikasi selalu di portal resmi.</p>
   </footer>
 
   <script src="data/ugm_prodi.js"></script>
@@ -1670,6 +1671,7 @@
     }
 
     function applyLanguage(lang) {
+      if (lang !== 'id' && lang !== 'en') lang = 'id';  // whitelist: invalid ?lang= must not persist
       currentLang = lang;
       localStorage.setItem('ugm_lang', lang);
       document.documentElement.lang = lang;

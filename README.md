@@ -197,3 +197,5 @@ The page loads its dataset from `data/ugm_prodi.js`, so no install or compilatio
 ## License
 
 Released under the [MIT License](LICENSE). Educational data compiled from official admission portals of Universitas Gadjah Mada (um.ugm.ac.id) and the Ministry of Primary and Secondary Education (Kemendikbudristek/BPPP).
+
+> **Unofficial / tidak resmi:** not affiliated with the university or SNPMB. Admissions data © the respective institutions (attributed to source); the MIT licence covers this site's code and original compilation only. Always verify figures on the official portal.
