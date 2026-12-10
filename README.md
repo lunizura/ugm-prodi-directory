@@ -181,6 +181,19 @@ This repository is part of an open data initiative covering Indonesian universit
 - [UNS Prodi Directory](https://github.com/lunizura/uns-prodi-directory) - Study programs, 15 faculties/schools, and accreditation directory for Universitas Sebelas Maret.
 - [UGM Prodi Directory](https://github.com/lunizura/ugm-prodi-directory) - Study programs, 19 faculties/schools, and accreditation directory for Universitas Gadjah Mada.
 
+## Run it
+
+No build step — it's a static site. Clone the repo and serve the folder over HTTP:
+
+```bash
+git clone https://github.com/lunizura/ugm-prodi-directory.git
+cd ugm-prodi-directory
+python -m http.server 8000
+# then open http://localhost:8000
+```
+
+The page loads its dataset from `data/ugm_prodi.js`, so no install or compilation is needed. To rebuild the dataset, run `python scripts/build_ugm_dataset.py`.
+
 ## License
 
 Released under the [MIT License](LICENSE). Educational data compiled from official admission portals of Universitas Gadjah Mada (um.ugm.ac.id) and the Ministry of Primary and Secondary Education (Kemendikbudristek/BPPP).
